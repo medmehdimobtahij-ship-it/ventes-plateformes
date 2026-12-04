@@ -2,6 +2,8 @@
 
 [![Tests](https://github.com/medmehdimobtahij-ship-it/ventes-plateformes/actions/workflows/tests.yml/badge.svg)](https://github.com/medmehdimobtahij-ship-it/ventes-plateformes/actions/workflows/tests.yml)
 
+**[▶ Try the live demo](https://ventes-plateformes-demo.pages.dev)** · runs entirely in your browser (PHP compiled to WebAssembly), with fictitious data: nothing is sent or saved.
+
 Some of the convenience stores we keep the books for sell through Uber Eats and Deliveroo.
 Every month their till system exports one line per product sold: order, platform, price, discount, VAT rate.
 A store has a few thousand of those lines a month, with 5.5 %, 10 % and 20 % VAT mixed in the same order, product discounts, cancelled orders and items that were never served.
